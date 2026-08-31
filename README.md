@@ -180,17 +180,6 @@ terraform destroy
 Confirm the correct AWS account and region before entering `yes`. This removes
 the bucket and its website object managed by this project.
 
-## Blog screenshot checklist
-
-Use these in a walkthrough or LinkedIn/blog article:
-
-1. The architecture graphic at the top of this README.
-2. `terraform plan` showing the resources Terraform will create.
-3. The apply-result graphic above, or your own terminal output.
-4. AWS Console → Objects showing `index.html`.
-5. AWS Console → Properties showing versioning, encryption, and website host.
-6. Your deployed site open at `website_url`.
-
 ## License
 
 MIT
