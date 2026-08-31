@@ -4,6 +4,9 @@ A beginner-friendly Terraform project that deploys a public static website to
 Amazon S3. It is designed to be cloned, configured, and applied directly to
 your own AWS account.
 
+See the [project learning path](LEARNING_PATH.md) for the beginner-to-production
+series, including the next network and IAM project.
+
 ![Architecture: Terraform deploys an S3 static website in AWS](screenshots/architecture.svg)
 
 ## Website preview
