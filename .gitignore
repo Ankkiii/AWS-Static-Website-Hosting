@@ -1,0 +1,15 @@
+# Terraform working files
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+crash.*.log
+tfplan
+
+# Keep provider dependency selections reproducible.
+!.terraform.lock.hcl
+
+# Local planning notes and the superseded local-emulator lesson.
+project.txt
+01-beginner-local-s3-application/
