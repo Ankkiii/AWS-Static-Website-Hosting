@@ -7,6 +7,18 @@ your own AWS account.
 See the [project learning path](LEARNING_PATH.md) for the beginner-to-production
 series, including the next network and IAM project.
 
+## Problem this solves
+
+Static websites are often deployed manually, which makes versioning, security
+settings, and repeatability easy to miss. This project turns the entire S3
+website setup into reviewed, repeatable Terraform code.
+
+## When to use this architecture
+
+Use it for simple public documentation, landing pages, portfolios, or marketing
+sites with no server-side rendering. Use CloudFront and a private S3 origin for
+production HTTPS, custom domains, and stronger edge security.
+
 ![Architecture: Terraform deploys an S3 static website in AWS](screenshots/architecture.svg)
 
 ## Website preview
