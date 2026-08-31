@@ -4,10 +4,11 @@ A beginner-friendly Terraform project that deploys a public static website to
 Amazon S3. It is designed to be cloned, configured, and applied directly to
 your own AWS account.
 
-> This repository targets **real AWS only**. It does not use a local AWS
-> emulator.
-
 ![Architecture: Terraform deploys an S3 static website in AWS](screenshots/architecture.svg)
+
+## Website preview
+
+![Static website home page](screenshots/index-page-preview.png)
 
 ## What Terraform creates
 
